@@ -1,0 +1,14 @@
+•	APPLICATIONS – 
+This hybrid topology (Star + Ring + Bus) is used to design a “Smart Campus Emergency Communication System” where a Central Control Unit, 
+multiple Zone Controllers, and field-level response teams coordinate during emergency situations such as fire alerts, medical emergencies, or security incidents. 
+The system ensures fast dissemination of information from the control center while also allowing lateral communication between zone controllers and 
+efficient coordination within individual response teams.
+
+•	EXPLANATION –
+The proposed communication system follows a hybrid network topology combining Star, Ring, and Bus structures to achieve reliability 
+and efficient information flow. The Central Control Unit acts as the main authority and is directly connected to all Zone Controllers, 
+forming a Star Topology that enables rapid broadcast of alerts and instructions. The Zone Controllers are also interconnected in a Ring Topology, 
+allowing continuous peer-to-peer communication and ensuring that critical messages can still circulate even if one link is disrupted. 
+Within each zone, the Zone Controller connects to multiple field-level response units using a Bus Topology, enabling quick task assignment, 
+status updates, and coordination among team members. This hybrid approach provides centralized monitoring, fault tolerance through ring communication, 
+and simplified internal coordination within response teams, making it suitable for real-time campus emergency management.
